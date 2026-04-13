@@ -1,4 +1,8 @@
 import os
+
+# Must be set before any app import so database.py picks up the correct URL
+os.environ.setdefault("DATABASE_URL", "sqlite:///./test.db")
+
 import pytest
 from sqlalchemy import create_engine, event
 from sqlalchemy.orm import sessionmaker
