@@ -93,6 +93,16 @@ docker pull kushyarwar/is601-module10:latest
 
 ---
 
+## Screenshots
+
+### GitHub Actions — Successful Workflow Run
+![GitHub Actions Workflow](Screenshots/github%20workflow.png)
+
+### Docker Hub — Image Pushed Successfully
+![Docker Hub Deployment](Screenshots/docker.png)
+
+---
+
 ## API Endpoints
 
 | Method | Path | Description |
